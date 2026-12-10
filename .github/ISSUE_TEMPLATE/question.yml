@@ -1,0 +1,15 @@
+name: "Question or feedback / 질문·의견"
+description: "Ask a question or share an idea / 궁금한 점이나 아이디어를 남겨 주세요"
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Do not include personal information.
+        Issues는 누구나 볼 수 있어요. 개인정보는 적지 마세요.
+  - type: textarea
+    id: body
+    attributes:
+      label: "Your question or feedback / 질문 또는 의견"
+    validations:
+      required: true

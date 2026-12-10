@@ -1,0 +1,30 @@
+name: "Bug report / 문제 신고"
+description: "Something doesn't work as expected / 앱이 예상대로 동작하지 않아요"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Do not attach recordings, transcripts or personal information.
+        Issues는 누구나 볼 수 있어요. 녹음, 받아쓴 글, 개인정보는 올리지 마세요.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "Device / 기기"
+      options: ["iPhone", "Mac"]
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: "OS and app version / OS·앱 버전"
+      placeholder: "iOS 26.1, Miyao 0.1 (7)"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happened? / 무슨 일이 있었나요?"
+      description: "Steps, what you expected, what you saw / 순서, 기대한 결과, 실제 결과"
+    validations:
+      required: true
